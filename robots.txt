@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://droscioliai.github.io/nofuss-scan-site/sitemap.xml
